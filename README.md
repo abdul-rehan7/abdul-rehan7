@@ -1,23 +1,19 @@
 <h1 align='center'>Hi <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" height="40px">, I'm Abdul Rehan</h1>
-<h3 align="center">Full-Stack Developer | NEXT JS | Vue JS | Sanity CMS </h3>
+<h3 align="center">(Full-Stack Developer | NEXT JS | Vue JS | Sanity CMS) </h3>
+<br>
+Full-stack web developer with extensive experience in building modern, scalable web applications using <b>React.js, Next.js, Node.js, TypeScript, JavaScript</b>, and modern UI libraries like <b>ShadCN UI, Chakra UI, and<b> Aceternity UI</b>. Currently working at <b>CryptoFleet.io</b>, contributing to feature development, UI/UX improvements, and backend integration.  
 
-<h2>My Portfolio: </h2>
-<h3 align="center"></h3>
+Experienced in building high-performance frontends for SaaS platforms, interactive dashboards, and web apps, along with robust backend APIs. Skilled in RESTful and GraphQL APIs, database integration (MongoDB, PostgreSQL), and deploying production-ready applications.  
 
-<img  align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:1360/1*zVnWJtyGOX_kUIDm6ccCfQ.gif">
-<head>
- 
-<meta name="google-site-verification" content="OwNPoadkq0mIvtPEy91GQhXDSzbuZCbcH1yJxV9430w" />
-<a href="https://www.abdulrehan.me/" target="_blank" >Take a Look Now 🔍</a><br><br>
+Passionate about AI and software automation, exploring ways to integrate AI solutions into web platforms. Hands-on experience in project planning, agile workflows, and collaborating with teams to deliver end-to-end solutions efficiently.  
 
-I have experience delivering frontend and full-stack solutions using **Next JS**, **Node.js**, and **Sanity CMS**, with a focus on speed, functionality, and code quality.
+In addition to professional projects, I have taught web development to students, covering JavaScript, TypeScript, React, and full-stack development concepts. I also enjoy experimenting with cutting-edge technologies like AI, machine learning, and blockchain integration for web applications.  
 
-- 🛠 Tech Stack: Next.js, React, TypeScript, Node.js, Sanity, TailwindCSS, ShadCN UI  
-- 🌍 Available for freelance and remote opportunities  
-- 📬 Contact: [abdulrehan0317@gmail.com](mailto:abdulrehan0317@gmail.com)
+Connect with me here 👇  
+[LinkedIn](https://www.linkedin.com/in/abdul-rehan/) | [GitHub](https://github.com/your-github) | [Portfolio](https://devtodeploy.co)  
 
- >"Delivering clean, scalable, and modern web solutions."
-
+Languages and Tools:  
+React.js, Next.js, Node.js, JavaScript, TypeScript, HTML, CSS, ShadCN UI, Chakra UI, Aceternity UI, MongoDB, PostgreSQL, Git, GitHub, Docker, REST APIs, GraphQL
 <br>
 <hr>
 
