@@ -10,7 +10,7 @@ Passionate about AI and software automation, exploring ways to integrate AI solu
 In addition to professional projects, I have taught web development to students, covering JavaScript, TypeScript, React, and full-stack development concepts. I also enjoy experimenting with cutting-edge technologies like AI, machine learning, and blockchain integration for web applications.  
 
 Connect with me here 👇  
-[LinkedIn](https://www.linkedin.com/in/abdul-rehan/) | [GitHub](https://github.com/your-github) | [Portfolio](https://www.abdulrehan.me)  
+[LinkedIn](https://www.linkedin.com/in/abdul-rehan/) 
 
 Languages and Tools:  
 React.js, Next.js, Node.js, JavaScript, TypeScript, HTML, CSS, ShadCN UI, Chakra UI, Aceternity UI, MongoDB, PostgreSQL, Git, GitHub, Docker, REST APIs, GraphQL
